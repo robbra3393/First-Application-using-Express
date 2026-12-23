@@ -1,0 +1,134 @@
+ 
+ 
+
+<!DOCTYPE html> 
+
+<html lang="en"> 
+
+<head> 
+
+    <meta charset="UTF-8"> 
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+    <title><%= title %></title> 
+
+ 
+
+    <style> 
+
+        body { 
+
+            font-family: Arial, sans-serif; 
+
+            background-color: #f4f4f4; 
+
+            margin: 0; 
+
+            padding: 30px; 
+
+        } 
+
+ 
+
+        .container { 
+
+            max-width: 850px; 
+
+            margin: auto; 
+
+            background: white; 
+
+            padding: 30px; 
+
+            border-radius: 10px; 
+
+        } 
+
+ 
+
+        h1 { 
+
+            color: #333; 
+
+            text-align: center; 
+
+        } 
+
+ 
+
+        h2 { 
+
+            color: #2874a6; 
+
+            border-bottom: 2px solid #ddd; 
+
+            padding-bottom: 10px; 
+
+        } 
+
+ 
+
+        li { 
+
+            margin-bottom: 20px; 
+
+            line-height: 1.6; 
+
+        } 
+
+ 
+
+        strong { 
+
+            color: #2874a6; 
+
+        } 
+
+    </style> 
+
+</head> 
+
+ 
+
+<body> 
+
+ 
+
+    <div class="container"> 
+
+ 
+
+        <h1><%= name %></h1> 
+
+ 
+
+        <h2><%= title %></h2> 
+
+ 
+
+        <ul> 
+
+            <% definitions.forEach(function(item) { %> 
+
+                <li> 
+
+                    <strong><%= item.name %>:</strong> 
+
+                    <%= item.definition %> 
+
+                </li> 
+
+            <% }); %> 
+
+        </ul> 
+
+ 
+
+    </div> 
+
+ 
+
+</body> 
+
+</html> 
